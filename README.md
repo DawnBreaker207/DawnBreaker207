@@ -44,6 +44,13 @@
   </picture>
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats-dawnbreaker.vercel.app?user=DawnBreaker207&theme=tokyonight&hide_border=true&date_format=j%2Fn%5B%2FY%5D" />
+    <img src="https://github-readme-streak-stats-dawnbreaker.vercel.app?user=DawnBreaker207&theme=default&hide_border=true&date_format=j%2Fn%5B%2FY%5D" alt="GitHub Commit Streak" />
+  </picture>
+</p>
+
 ## 🧭 Architecture & Stack
 
 <p align="center">
@@ -78,11 +85,47 @@ Go            █░░░░░░░░░░░░░░░░░░░░░
   </picture>
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DawnBreaker207/DawnBreaker207/main/dist/grid-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/DawnBreaker207/DawnBreaker207/main/dist/grid-snake.svg" width="100%" alt="GitHub contribution snake animation" />
+  </picture>
+</p>
+
+<details>
+<summary>🕹️ More Contribution Graphs (3D Matrix &amp; Pacman)</summary>
+
+<p align="center">
+  <a href="https://dawn.io.vn" target="_blank">
+    <img src="https://raw.githubusercontent.com/DawnBreaker207/DawnBreaker207/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D Contribution Matrix" />
+  </a>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DawnBreaker207/DawnBreaker207/output/pacman-contribution-graph-dark.svg" />
+    <img src="https://raw.githubusercontent.com/DawnBreaker207/DawnBreaker207/output/pacman-contribution-graph.svg" width="100%" alt="Pacman contribution graph animation" />
+  </picture>
+</p>
+
+</details>
+
 ## 🌃 Pixel Vibes
 
 <p align="center">
   <img src="./assets/scenery_city.gif" width="49%" alt="City Sunset Pixel Art" />
   <img src="./assets/railbridge.gif" width="49%" alt="Rail Bridge Pixel Art" />
+</p>
+
+## 🏆 Achievements
+
+<p align="center">
+  <a href="https://github.com/DawnBreaker207/github-profile-trophy" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy-xi-flax.vercel.app/?username=DawnBreaker207&theme=tokyonight&column=6&margin-w=10&margin-h=10&no-frame=true" />
+      <img src="https://github-profile-trophy-xi-flax.vercel.app/?username=DawnBreaker207&theme=flat&column=6&margin-w=10&margin-h=10&no-frame=true" alt="GitHub Profile Trophies" />
+    </picture>
+  </a>
 </p>
 
 ## 🧰 Dev Environment
