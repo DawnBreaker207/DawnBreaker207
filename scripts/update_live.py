@@ -14,15 +14,7 @@ from pathlib import Path
 
 USERNAME = "DawnBreaker207"
 EXCLUDED_REPOS = {"DawnBreaker207", "dawn"}
-PINNED_REPOS = ["PC-Retail", "CinePlex"]
 MARKUP_LANGS = {"HTML", "CSS", "SCSS", "Less", "TeX"}
-LANG_COLORS = {
-    "Java": "#b07219",
-    "TypeScript": "#3178c6",
-    "Go": "#00ADD8",
-    "Python": "#3572A5",
-    "JavaScript": "#f1e05a",
-}
 
 ROOT = Path(__file__).resolve().parent.parent
 README_PATH = ROOT / "README.md"
@@ -157,25 +149,6 @@ def make_bar(pct: float, width: int = 22) -> str:
     filled = int(round((pct / 100.0) * width))
     filled = max(1, min(width, filled))
     return "█" * filled + "░" * (width - filled)
-
-
-def wrap_lines(text_str: str, max_chars: int = 58, max_lines: int = 2) -> list[str]:
-    words = (text_str or "Open-source engineering project.").split()
-    lines, cur = [], ""
-    for w in words:
-        cand = f"{cur} {w}".strip()
-        if len(cand) <= max_chars:
-            cur = cand
-        else:
-            lines.append(cur)
-            cur = w
-            if len(lines) == max_lines:
-                break
-    if cur and len(lines) < max_lines:
-        lines.append(cur)
-    if len(lines) == max_lines and len(" ".join(words)) > len(" ".join(lines)):
-        lines[-1] = lines[-1][: max_chars - 1].rstrip() + "…"
-    return lines
 
 
 def render_neofetch_card(t: dict, mode: str, avatar_uri: str, uptime: str, public_repos: int, active_days: int, followers: int, top_repos: list[dict], today_utc: str) -> str:
@@ -339,76 +312,6 @@ def render_gauges_card(t: dict, active_days: int, langs: list[tuple[str, float]]
     )
 
 
-def fetch_ci_status(repo_name: str, pushed_date: str) -> tuple[str, str]:
-    try:
-        data = api_get(f"https://api.github.com/repos/{USERNAME}/{repo_name}/actions/runs?per_page=1")
-        runs = data.get("workflow_runs") or []
-        if runs:
-            run = runs[0]
-            concl = run.get("conclusion")
-            status = run.get("status")
-            if concl == "success":
-                return ("CI PASSING", "green")
-            if concl == "failure":
-                return ("CI FAILING", "pink")
-            if status in ("in_progress", "queued"):
-                return ("CI RUNNING", "amber")
-    except Exception:
-        pass
-    return (f"LIVE · {pushed_date}", "green")
-
-
-def render_pin_card(t: dict, repo: dict, ci_label: str, ci_color_key: str) -> str:
-    name = repo.get("name", "")
-    desc_lines = wrap_lines(repo.get("description") or "", max_chars=56, max_lines=2)
-    lang = repo.get("language") or "Code"
-    lang_col = LANG_COLORS.get(lang, t["blue"])
-    stars = int(repo.get("stargazers_count") or 0)
-    forks = int(repo.get("forks_count") or 0)
-    pushed = (repo.get("pushed_at") or "")[:10]
-    topics = (repo.get("topics") or [])[:4]
-    ci_col = t.get(ci_color_key, t["green"])
-
-    desc_svg = "".join(
-        f'<text x="28" y="{88 + idx * 22}" font-family="{FONT_SANS}" font-size="15.5" fill="{t["muted"]}">{escape(line)}</text>'
-        for idx, line in enumerate(desc_lines)
-    )
-
-    topic_svg = []
-    tx = 28
-    for tp in topics:
-        tw = int(round(len(tp) * 7.2 + 20))
-        if tx + tw > 712:
-            break
-        topic_svg.append(
-            f'<rect x="{tx}" y="132" width="{tw}" height="24" rx="6" fill="{t["tile"]}" stroke="{t["border"]}" stroke-width="1"/>'
-            f'<text x="{tx + tw / 2:.1f}" y="148" text-anchor="middle" font-family="{FONT_MONO}" font-size="11.5" font-weight="600" fill="{t["blue"]}">{escape(tp)}</text>'
-        )
-        tx += tw + 8
-
-    pill_w = max(136, int(round(len(ci_label) * 7.4 + 34)))
-    pill_x = 712 - pill_w
-
-    return (
-        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 224" role="img" '
-        f'aria-label="{escape(name)} repository card — {escape(ci_label)}, {escape(lang)}, {stars} stars">\n'
-        f'  <rect x="1" y="1" width="738" height="222" rx="14" fill="{t["panel"]}" stroke="{t["border"]}" stroke-width="2"/>\n'
-        f'  <rect x="28" y="1" width="76" height="3.5" rx="1.75" fill="{t["blue"]}"/>\n'
-        f'  <path d="M30 33.5a1.5 1.5 0 0 1 1.5-1.5h11a1.5 1.5 0 0 1 1.5 1.5v13a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 30 46.5v-13zm2.5.5v12h9V34h-9z" fill="{t["dim"]}"/>\n'
-        f'  <text x="54" y="46" font-family="{FONT_SANS}" font-size="21" font-weight="700" fill="{t["ink"]}">{escape(name)}</text>\n'
-        f'  <rect x="{pill_x}" y="25" width="{pill_w}" height="26" rx="13" fill="{t["tile"]}" stroke="{t["border"]}" stroke-width="1.2"/>\n'
-        f'  <circle cx="{pill_x + 16}" cy="38" r="4" fill="{ci_col}"/>\n'
-        f'  <text x="{pill_x + 28}" y="42" font-family="{FONT_MONO}" font-size="11.5" font-weight="700" fill="{t["muted"]}">{escape(ci_label)}</text>\n'
-        f'  {desc_svg}\n'
-        f'  {"".join(topic_svg)}\n'
-        f'  <circle cx="34" cy="190" r="5.5" fill="{lang_col}"/>\n'
-        f'  <text x="48" y="194.5" font-family="{FONT_MONO}" font-size="13.5" font-weight="600" fill="{t["ink"]}">{escape(lang)}</text>\n'
-        f'  <text x="150" y="194.5" font-family="{FONT_MONO}" font-size="13.5" fill="{t["dim"]}">★ {stars}   ⑂ {forks}   ·   Updated {escape(pushed)}</text>\n'
-        f'  <text x="712" y="194.5" text-anchor="end" font-family="{FONT_MONO}" font-size="13" font-weight="600" fill="{t["blue"]}">View Repo ↗</text>\n'
-        f'</svg>\n'
-    )
-
-
 def replace_marker_block(text: str, name: str, new_body: str) -> str:
     start = f"<!--START_SECTION:{name}-->"
     end = f"<!--END_SECTION:{name}-->"
@@ -440,16 +343,6 @@ def main():
     uptime = compute_uptime(user.get("created_at", ""))
 
     OUT_DIR.mkdir(parents=True, exist_ok=True)
-    repo_by_name = {r.get("name"): r for r in repos}
-    for pin_name in PINNED_REPOS:
-        pin_repo = repo_by_name.get(pin_name) or api_get(f"https://api.github.com/repos/{USERNAME}/{pin_name}")
-        ci_label, ci_color_key = fetch_ci_status(pin_name, (pin_repo.get("pushed_at") or "")[:10])
-        slug = pin_name.lower()
-        for mode, theme in THEMES.items():
-            (OUT_DIR / f"pin-{slug}-{mode}.svg").write_text(
-                render_pin_card(theme, pin_repo, ci_label, ci_color_key), encoding="utf-8", newline="\n"
-            )
-
     for mode, theme in THEMES.items():
         (OUT_DIR / f"neofetch-card-{mode}.svg").write_text(
             render_neofetch_card(theme, mode, avatar_uri, uptime, public_repos, active_days, followers_count, active_repos, today_utc),

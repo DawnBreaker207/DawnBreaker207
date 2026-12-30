@@ -48,13 +48,6 @@
   </picture>
 </p>
 
-## 📌 Pinned Repositories
-
-<p align="center">
-  <a href="https://github.com/DawnBreaker207/PC-Retail"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/studio/pin-pc-retail-dark.svg" /><img src="./assets/studio/pin-pc-retail-light.svg" width="49%" alt="PC-Retail live repository card" /></picture></a>
-  <a href="https://github.com/DawnBreaker207/CinePlex"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/studio/pin-cineplex-dark.svg" /><img src="./assets/studio/pin-cineplex-light.svg" width="49%" alt="CinePlex live repository card" /></picture></a>
-</p>
-
 ## 🧭 Architecture & Stack
 
 <p align="center">
