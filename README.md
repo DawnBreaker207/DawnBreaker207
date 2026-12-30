@@ -88,12 +88,15 @@ Go            █░░░░░░░░░░░░░░░░░░░░░
 ## 🧰 Dev Environment
 
 <details>
-<summary>Show stack &amp; daily tooling</summary>
+<summary>Show daily setup &amp; workflow</summary>
 
-- **Languages &amp; Runtimes:** Java (21 / 25), Go 1.24, TypeScript, JavaScript, Node.js
-- **Frameworks:** Spring Boot (3.5 / 4), Angular (Zoneless / SSR / NgRx Signals), React, Astro, Tailwind CSS
-- **Data &amp; Messaging:** PostgreSQL, MySQL, MongoDB, Redis / Valkey, Apache Kafka, Flyway, Prisma
-- **Containers &amp; Observability:** Docker, Kubernetes (k3d), Traefik, Prometheus, Grafana, Loki, GitHub Actions
+| Category | Daily Setup |
+| :--- | :--- |
+| **IDE &amp; Editors** | IntelliJ IDEA (Java / Spring), Visual Studio Code |
+| **OS &amp; Terminal** | Windows + WSL2 (Ubuntu), Windows Terminal, PowerShell, Bash |
+| **API &amp; Databases** | DataGrip, DBeaver, Postman / Bruno |
+| **Containers &amp; CLI** | Docker Desktop, Kubernetes (`k3d`), Git, GitHub CLI (`gh`) |
+| **AI Workflow** | Antigravity &amp; Agentic CLI tooling |
 
 </details>
 
