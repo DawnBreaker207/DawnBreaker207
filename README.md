@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/studio/signature-dark.svg" />
-    <img src="./assets/studio/signature-light.svg" width="100%" alt="DAWNBREAKER — Ngo Tung Anh, Java Backend Specialist" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DawnBreaker207/DawnBreaker207/main/assets/studio/signature-dark.svg" />
+    <img src="https://raw.githubusercontent.com/DawnBreaker207/DawnBreaker207/main/assets/studio/signature-light.svg" width="100%" alt="DAWNBREAKER — Ngo Tung Anh, Java Backend Specialist" />
   </picture>
 </p>
 
@@ -29,22 +29,22 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/studio/neofetch-card-dark.svg" />
-    <img src="./assets/studio/neofetch-card-light.svg" width="100%" alt="Neofetch profile card for DawnBreaker207" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DawnBreaker207/DawnBreaker207/main/assets/studio/neofetch-card-dark.svg" />
+    <img src="https://raw.githubusercontent.com/DawnBreaker207/DawnBreaker207/main/assets/studio/neofetch-card-light.svg" width="100%" alt="Neofetch profile card for DawnBreaker207" />
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/studio/followers-card-dark.svg" />
-    <img src="./assets/studio/followers-card-light.svg" width="100%" alt="Latest followers of DawnBreaker207" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DawnBreaker207/DawnBreaker207/main/assets/studio/followers-card-dark.svg" />
+    <img src="https://raw.githubusercontent.com/DawnBreaker207/DawnBreaker207/main/assets/studio/followers-card-light.svg" width="100%" alt="Latest followers of DawnBreaker207" />
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/studio/gauges-card-dark.svg" />
-    <img src="./assets/studio/gauges-card-light.svg" width="100%" alt="Engineering telemetry radial gauges for DawnBreaker207" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DawnBreaker207/DawnBreaker207/main/assets/studio/gauges-card-dark.svg" />
+    <img src="https://raw.githubusercontent.com/DawnBreaker207/DawnBreaker207/main/assets/studio/gauges-card-light.svg" width="100%" alt="Engineering telemetry radial gauges for DawnBreaker207" />
   </picture>
 </p>
 
@@ -52,26 +52,13 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/studio/stack-card-dark.svg" />
-    <img src="./assets/studio/stack-card-light.svg" width="100%" alt="Architecture and Tech Stack: Backend Core (Java 21/25, Spring Boot, Go 1.24, Node.js), Architecture (Modular Monolith, Microservices, ArchUnit, REST/Events), Data and Messaging (PostgreSQL, MySQL, MongoDB, Redis, Kafka), Frontend and Cloud (TypeScript, Angular, React, Docker, k3d)" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DawnBreaker207/DawnBreaker207/main/assets/studio/stack-card-dark.svg" />
+    <img src="https://raw.githubusercontent.com/DawnBreaker207/DawnBreaker207/main/assets/studio/stack-card-light.svg" width="100%" alt="Architecture and Tech Stack: Backend Core (Java 21/25, Spring Boot, Go 1.24, Node.js), Architecture (Modular Monolith, Microservices, ArchUnit, REST/Events), Data and Messaging (PostgreSQL, MySQL, MongoDB, Redis, Kafka), Frontend and Cloud (TypeScript, Angular, React, Docker, k3d)" />
   </picture>
 </p>
 
 <p align="center">
   <img src="./assets/coder.gif" width="100%" alt="MultiTasking Pixel Coder" />
-</p>
-
-## 📊 GitHub Snapshot
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DawnBreaker207/github-stats/master/generated/overview.svg#gh-dark-mode-only" />
-    <img alt="GitHub overview stats" src="https://raw.githubusercontent.com/DawnBreaker207/github-stats/master/generated/overview.svg#gh-light-mode-only" width="380" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DawnBreaker207/github-stats/master/generated/languages.svg#gh-dark-mode-only" />
-    <img alt="Top languages stats" src="https://raw.githubusercontent.com/DawnBreaker207/github-stats/master/generated/languages.svg#gh-light-mode-only" width="380" />
-  </picture>
 </p>
 
 ## 📝 Codebase Breakdown
@@ -90,8 +77,8 @@ JavaScript    █░░░░░░░░░░░░░░░░░░░░░
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/studio/contrib-dark.svg" />
-    <img src="./assets/studio/contrib-light.svg" width="100%" alt="DAWNBREAKER GitHub contribution graph" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DawnBreaker207/DawnBreaker207/main/assets/studio/contrib-dark.svg" />
+    <img src="https://raw.githubusercontent.com/DawnBreaker207/DawnBreaker207/main/assets/studio/contrib-light.svg" width="100%" alt="DAWNBREAKER GitHub contribution graph" />
   </picture>
 </p>
 
