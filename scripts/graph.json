@@ -1,0 +1,14 @@
+{
+  "user": "DawnBreaker207",
+  "word": "DAWNBREAKER",
+  "dark": {
+    "empty": "#161B22",
+    "word": "#FF9E64",
+    "levels": ["#1E293B", "#2E4A85", "#4C75C8", "#7AA2F7"]
+  },
+  "light": {
+    "empty": "#EBEDF0",
+    "word": "#EA580C",
+    "levels": ["#DBEAFE", "#93C5FD", "#3B82F6", "#1D4ED8"]
+  }
+}

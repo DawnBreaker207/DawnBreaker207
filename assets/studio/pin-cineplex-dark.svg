@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 224" role="img" aria-label="CinePlex repository card — CI PASSING, Java, 0 stars">
+  <rect x="1" y="1" width="738" height="222" rx="14" fill="#161B22" stroke="#30363D" stroke-width="2"/>
+  <rect x="28" y="1" width="76" height="3.5" rx="1.75" fill="#7AA2F7"/>
+  <path d="M30 33.5a1.5 1.5 0 0 1 1.5-1.5h11a1.5 1.5 0 0 1 1.5 1.5v13a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 30 46.5v-13zm2.5.5v12h9V34h-9z" fill="#8B949E"/>
+  <text x="54" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#F0F6FC">CinePlex</text>
+  <rect x="576" y="25" width="136" height="26" rx="13" fill="#0D1117" stroke="#30363D" stroke-width="1.2"/>
+  <circle cx="592" cy="38" r="4" fill="#9ECE6A"/>
+  <text x="604" y="42" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#9AA5CE">CI PASSING</text>
+  <text x="28" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" fill="#9AA5CE">Single-brand cinema ticketing, box-office POS &amp;</text><text x="28" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" fill="#9AA5CE">operations platform — 10-module Java 21 / Spring Boot…</text>
+  <rect x="28" y="132" width="70" height="24" rx="6" fill="#0D1117" stroke="#30363D" stroke-width="1"/><text x="63.0" y="148" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#7AA2F7">angular</text><rect x="106" y="132" width="78" height="24" rx="6" fill="#0D1117" stroke="#30363D" stroke-width="1"/><text x="145.0" y="148" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#7AA2F7">archunit</text><rect x="192" y="132" width="63" height="24" rx="6" fill="#0D1117" stroke="#30363D" stroke-width="1"/><text x="223.5" y="148" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#7AA2F7">cinema</text><rect x="263" y="132" width="49" height="24" rx="6" fill="#0D1117" stroke="#30363D" stroke-width="1"/><text x="287.5" y="148" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#7AA2F7">java</text>
+  <circle cx="34" cy="190" r="5.5" fill="#b07219"/>
+  <text x="48" y="194.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="600" fill="#F0F6FC">Java</text>
+  <text x="150" y="194.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13.5" fill="#8B949E">★ 0   ⑂ 0   ·   Updated 2026-12-30</text>
+  <text x="712" y="194.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" font-weight="600" fill="#7AA2F7">View Repo ↗</text>
+</svg>
