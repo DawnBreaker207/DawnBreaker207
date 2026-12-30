@@ -20,12 +20,17 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Refresh contribution graph and live telemetry
+      - name: Refresh contribution graph, live telemetry, and pinned gists
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GIST_TOKEN: ${{ secrets.GIST_TOKEN }}
+          GIST_ID_SYSTEMS: ff5c4b94ca553110fef43ae8ddf93bdd
+          GIST_ID_STATS: 0b22873f25cbc6939a7eb7e3246e781c
+          GIST_ID_ACTIVITY: 4ef47c0ad7cb55ead261190d55f124d6
         run: |
           python scripts/graph.py
           python scripts/update_live.py
+          python scripts/update_gists.py
 
       - name: Commit and push updates
         run: |
