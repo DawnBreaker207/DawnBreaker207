@@ -13,7 +13,15 @@ from html import escape
 from pathlib import Path
 
 USERNAME = "DawnBreaker207"
-EXCLUDED_REPOS = {"DawnBreaker207", "dawn"}
+EXCLUDED_REPOS = {
+    "DawnBreaker207",
+    "dawn",
+    ".Net-MVC",
+    "github-stats",
+    "Profile-Setup",
+    "Devops-Setup",
+    "Job-Profile",
+}
 MARKUP_LANGS = {"HTML", "CSS", "SCSS", "Less", "TeX"}
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -363,10 +371,10 @@ def main():
     top_three = active_repos[:3]
     repo_links = ", ".join(f"[{r['name']}]({r['html_url']})" for r in top_three)
     now_building_md = "\n".join([
-        f"- Active repositories: {repo_links}.",
-        "- Designing scalable **Java (21/25) &amp; Spring Boot** backends — from ArchUnit-enforced Modular Monoliths to Go + Java Microservices.",
-        "- Building end-to-end systems paired with **TypeScript, Angular &amp; React**, backed by **PostgreSQL, Redis &amp; Apache Kafka**.",
-        f"- Open to **Java Backend / Full-Stack engineering roles** and technical collaborations *(synced {today_utc} UTC)*.",
+        "- Shipping steady updates across full-stack &amp; backend engineering projects.",
+        f"- Maintaining active projects: {repo_links}.",
+        "- Focusing on **Java (21/25), Spring Boot, Go, TypeScript &amp; Angular** with clean, scalable architecture.",
+        f"- Updated automatically on {today_utc} (UTC).",
     ])
 
     bar_lines = [f"{lang:<14}{make_bar(pct)}   {pct:5.1f} %" for lang, pct in langs]

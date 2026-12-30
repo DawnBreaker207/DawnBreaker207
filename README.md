@@ -1,9 +1,5 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DawnBreaker207/DawnBreaker207/main/assets/studio/signature-light.svg" />
-    <img src="https://raw.githubusercontent.com/DawnBreaker207/DawnBreaker207/main/assets/studio/signature-dark.svg" width="100%" alt="DAWNBREAKER — Ngo Tung Anh, Java Backend Specialist" />
-  </picture>
-</p>
+<h1 align="center">Hi 👋, I'm DawnBreaker</h1>
+<h3 align="center">Full-Stack Engineer building scalable Java backends and modern web systems.</h3>
 
 <p align="center">
   <a href="https://github.com/DawnBreaker207"><img alt="GitHub · DawnBreaker207" src="https://img.shields.io/badge/GitHub-DawnBreaker207-181717?style=for-the-badge&logo=github&logoColor=white" height="28" /></a>
@@ -17,10 +13,10 @@
 <img align="right" width="210" src="./assets/mario_coder.gif" alt="Mario Coder Pixel Art" />
 
 <!--START_SECTION:now-building-->
-- Active repositories: [CinePlex](https://github.com/DawnBreaker207/CinePlex), [PC-Retail](https://github.com/DawnBreaker207/PC-Retail), [.Net-MVC](https://github.com/DawnBreaker207/.Net-MVC).
-- Designing scalable **Java (21/25) &amp; Spring Boot** backends — from ArchUnit-enforced Modular Monoliths to Go + Java Microservices.
-- Building end-to-end systems paired with **TypeScript, Angular &amp; React**, backed by **PostgreSQL, Redis &amp; Apache Kafka**.
-- Open to **Java Backend / Full-Stack engineering roles** and technical collaborations *(synced 2026-12-30 UTC)*.
+- Shipping steady updates across full-stack &amp; backend engineering projects.
+- Maintaining active projects: [CinePlex](https://github.com/DawnBreaker207/CinePlex), [PC-Retail](https://github.com/DawnBreaker207/PC-Retail), [AI-Agents](https://github.com/DawnBreaker207/AI-Agents).
+- Focusing on **Java (21/25), Spring Boot, Go, TypeScript &amp; Angular** with clean, scalable architecture.
+- Updated automatically on 2026-12-30 (UTC).
 <!--END_SECTION:now-building-->
 
 <br clear="right" />
@@ -65,11 +61,11 @@
 
 <!--START_SECTION:shipping-log-->
 ```txt
-TypeScript    ██████████░░░░░░░░░░░░    45.3 %
-Java          ███████░░░░░░░░░░░░░░░    32.1 %
-Go            ████░░░░░░░░░░░░░░░░░░    17.2 %
-Python        █░░░░░░░░░░░░░░░░░░░░░     1.9 %
-JavaScript    █░░░░░░░░░░░░░░░░░░░░░     1.8 %
+TypeScript    ███████████░░░░░░░░░░░    49.8 %
+Java          ██████████░░░░░░░░░░░░    44.2 %
+Python        █░░░░░░░░░░░░░░░░░░░░░     2.3 %
+JavaScript    █░░░░░░░░░░░░░░░░░░░░░     1.5 %
+Go            █░░░░░░░░░░░░░░░░░░░░░     1.0 %
 ```
 <!--END_SECTION:shipping-log-->
 
