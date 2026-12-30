@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DawnBreaker207/DawnBreaker207/main/assets/studio/signature-dark.svg" />
-    <img src="https://raw.githubusercontent.com/DawnBreaker207/DawnBreaker207/main/assets/studio/signature-light.svg" width="100%" alt="DAWNBREAKER — Ngo Tung Anh, Java Backend Specialist" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DawnBreaker207/DawnBreaker207/main/assets/studio/signature-light.svg" />
+    <img src="https://raw.githubusercontent.com/DawnBreaker207/DawnBreaker207/main/assets/studio/signature-dark.svg" width="100%" alt="DAWNBREAKER — Ngo Tung Anh, Java Backend Specialist" />
   </picture>
 </p>
 
